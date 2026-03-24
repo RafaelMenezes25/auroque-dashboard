@@ -1,0 +1,50 @@
+Fundos;CNPJ;Tipo;Observação da Mesa;Prazo de liquidação (D+);Público;Classe;Subclasse;Estratégia Principal
+Fundo 24 Horas FIRF RL;55.577.828/0001-07;Crédito Liquidez diária;Alocar somente o emergencial;0;Investidores em geral;Crédito;Crédito High Grade (CDI +);Crédito Bancário / Liquidez diária
+Drys Shelter FIC FIF RF CP LP RL;52.282.978/0001-97;Crédito Liquidez diária;;1;Investidores em geral;Crédito;Crédito High Grade (CDI +);Crédito Híbrido / Liquidez diária
+Tivio Banks RF CP FIF RL;10.347.493/0001-94;Crédito Liquidez diária;Alocar somente o necessário em D0;0;Investidores em geral;Crédito;Crédito High Grade (CDI +);Crédito Bancário / Liquidez diária
+A1 CP High Grade FIF CIC RF CP RL;57.832.914/0001-36;Crédito Liquidez diária;;1;Investidores em geral;Crédito;Crédito High Grade (CDI +);Crédito Híbrido / Liquidez diária
+Bradesco Zupo FIC FIRF LP CP;34.109.809/0001-78;Crédito Média liquidez;;6;Investidores em geral;Crédito;Crédito High Grade (CDI +);Crédito Híbrido / Média liquidez (até D+10)
+Vinland Crédito 10 FIC FIRF;53.678.015/0001-70;Crédito Média liquidez;;10;Investidores em geral;Crédito;Crédito High Grade (CDI +);Crédito Híbrido / Média liquidez (até D+10)
+V8 Cash Platinum FIF;42.774.627/0001-40;Crédito Média liquidez;;12;Investidores em geral;Crédito;Crédito High Grade (CDI +);Crédito Híbrido / Média liquidez (até D+29)
+XP Crédito Estruturado 15 FIC de FIF RF CP LP RL;29.813.596/0001-20;Crédito Média liquidez;;17;Investidores em geral;Crédito;Crédito High Grade (CDI +);Crédito Híbrido / Média liquidez (até D+29)
+Compass Yield 30 FIF RF CP LP RL;36.318.479/0001-56;Crédito Liquidez Longa;Fazer composição com no mín. 2 fundos;30;Investidores em geral;Crédito;Crédito High/Mid Grade (CDI +);Crédito Corporativo / Liquidez longa (até D+30-60)
+JGP Crédito Advisory FIF Multimercado CP RL;28.767.162/0001-79;Crédito Liquidez Longa;Fazer composição com no mín. 2 fundos;46;Investidores em geral;Crédito;Crédito High/Mid Grade (CDI +);Crédito Corporativo / Liquidez longa (até D+30-60)
+AZ Quest Altro Advisory FIC de FIF Multimercado CP;34.370.777/0001-60;Crédito Liquidez Longa;Fazer composição com no mín. 2 fundos;45;Investidores em geral;Crédito;Crédito High/Mid Grade (CDI +);Crédito Corporativo / Liquidez longa (até D+30-60)
+Legacy Capital Credit Advisory FIC FIM CP;39.487.617/0001-19;Crédito Liquidez Longa;Fazer composição com no mín. 2 fundos;46;Investidores em geral;Crédito;Crédito High/Mid Grade (CDI +);Crédito Corporativo / Liquidez longa (até D+30-60)
+XP Corporate Top CP FIF FIRF LP RL;04.621.721/0001-70;Crédito Liquidez Longa;Fazer composição com no mín. 2 fundos;30;Investidores em geral;Crédito;Crédito High/Mid Grade (CDI +);Crédito Corporativo / Liquidez longa (até D+30-60)
+Absolute Hidra IPCA FIC de FIF RF Investimento em Infra CP;51.112.363/0001-50;Inflação;Fazer composição com no mín. 2 fundos;31;Investidores em geral;Crédito;Debêntures de Infraestrutura;Não hegdeado / IMAB5
+Sparta Debêntures Incentivadas Inflação FIC de Fundos Incentivados de Investimento Financeiro;39.959.025/0001-52;Inflação;Fazer composição com no mín. 2 fundos;32;Investidores em geral;Crédito;Debêntures de Infraestrutura;Hedgeado
+XP IMAB5 Debêntures Incentivadas RL;55.994.151/0001-02;Inflação;Fazer composição com no mín. 2 fundos;31;Investidores em geral;Crédito;Debêntures de Infraestrutura;Não hegdeado / IMAB5
+Valora Vanguard FIC de FIDC RL;59.657.690/0001-07;FIDC;Só usar se o cliente não for IQ ou compor escadinha de liquidez;45;Investidores em geral;Crédito;Crédito High Yield;FIDC
+Jive BossaNova 90 FIDC;58.893.662/0001-18;FIDC;Só usar se o cliente não for IQ;91;Investidores em geral;Crédito;Crédito High Yield;FIDC
+Solis Capital Antares Pioneiro FIC FIDC;55.318.040/0001-78;FIDC;Só usar se o cliente não for IQ;60;Investidores em geral;Crédito;Crédito High Yield;FIDC
+Tivio Alt 90 FIDC RL;61.020.441/0001-40;FIDC;;92;Investidores em geral;Crédito;Crédito High Yield;FIDC
+Verde AM Ipê FIDC RL;54.851.094/0001-31;FIDC;;360;Investidores em geral;Crédito;Crédito High Yield;"""Hedge Fund"" de Crédito / Crédito Estruturado"
+AZ Quest Low Vol FIF Multimercado;10.320.188/0001-09;Multimercado;;1;Investidores em geral;Multimercado;Baixa Volatilidade;Termo
+Absolute Hedge FIC de FIF Multimercado RL;18.860.059/0001-15;Multimercado;Só usar se não for alocar no Absolute Vertex;5;Investidores em geral;Multimercado;Média Volatilidade;Macro
+Quantitas FIM Galápagos;27.928.186/0001-08;Multimercado;;15;Investidores em geral;Multimercado;Média Volatilidade;Macro
+Quantitas FIC FIM Mallorca;22.918.359/0001-85;Multimercado;;15;Investidores em geral;Multimercado;Média Volatilidade;Macro
+Genoa Capital Radar Advisory FIF;36.017.731/0001-97;Multimercado;;31;Investidores em geral;Multimercado;Alta Volatilidade;Macro
+Absolute Vertex Advisory FIC FIF Multi;28.947.266/0001-65;Multimercado;;45;Investidores em geral;Multimercado;Alta Volatilidade;Macro
+Legacy Capital Advisory FIC FIM RL;30.566.221/0001-92;Multimercado;;31;Investidores em geral;Multimercado;Alta Volatilidade;Macro
+V8 Speedway Long Short FIF FIF Multimercado;39.354.762/0001-21;Multimercado;;17;Investidores em geral;Multimercado;Alta Volatilidade;Long & Short
+Real Investor FIC de FIF Multimercado RL;28.911.549/0001-57;Multimercado;Só usar se o cliente não for alocar no FIA;30;Investidores em geral;Multimercado;Alta Volatilidade;Long & Short
+Real Investor FIC de FIF em Ações RL;10.500.884/0001-05;Ações;;29;Investidores em geral;Ações;Long Only;Valor
+Guepardo Institucional FIF em Cotas FIA RL;08.830.947/0001-31;Ações;;32;Investidores em geral;Ações;Long Only;Valor
+Brasil Capital 30 Advisory FIF FIA RL;34.430.477/0001-29;Ações;;32;Investidores em geral;Ações;Long Only;Growth
+IP Participações IPG FIC FIF Ações RL;12.082.452/0001-49;Ações;;32;Investidores em geral;Ações;Long Only;Brasil + EUA
+Trígono Flagship 60 Small Caps FIF em Cotas de FIA;35.471.498/0001-55;Ações;;62;Investidores em geral;Ações;Long Only;Small/Mid Caps
+Tarpon GT 90 FIF FIA;42.922.205/0001-74;Ações;;92;Investidores em geral;Ações;Long Only;Small/Mid Caps
+AZ Quest Small Mid Caps FIC FIA;11.392.165/0001-72;Ações;;29;Investidores em geral;Ações;Long Only;Small/Mid Caps
+Ouro Preto FIC de FIDC;14.171.578/0001-15;FIDC;;71;Investidores qualificados;Crédito;Crédito High Yield;FIDC
+Capitania Yield 120 FIC FIDC;50.367.933/0001-90;FIDC;;120;Investidores qualificados;Crédito;Crédito High Yield;FIDC
+Tivio Alt Credito High Yield 180 FIDC RL;58.038.938/0001-80;FIDC;;182;Investidores qualificados;Crédito;Crédito High Yield;"""Hedge Fund"" de Crédito / Crédito Estruturado"
+Pátria Crédito Estruturado 365 FIC FIM CP;49.983.891/0001-32;Crédito Liquidez Longa;;366;Investidores qualificados;Crédito;Crédito High Yield;"""Hedge Fund"" de Crédito / Crédito Estruturado"
+AZ Quest Supra FIC FIF Multimercado CP;36.352.498/0001-07;Crédito Liquidez Longa;;60;Investidores qualificados;Crédito;Crédito High Yield;"""Hedge Fund"" de Crédito / Crédito Estruturado"
+XP Crédito Estruturado 120 FIC de FIF Multimercado CP RL;22.003.930/0001-31;Crédito Liquidez Longa;;122;Investidores qualificados;Crédito;Crédito High Yield;"""Hedge Fund"" de Crédito / Crédito Estruturado"
+XP Crédito Estruturado 360 FIDC RL;27.227.796/0001-76;FIDC;;362;Investidores qualificados;Crédito;Crédito High Yield;"""Hedge Fund"" de Crédito / Crédito Estruturado"
+Vista Macro Absoluto FI Financeiro em Cotas de FIM;57.339.074/0001-74;Multimercado;;61;Investidores qualificados;Multimercado;Alta Volatilidade;Macro
+IP Value Hedge Advisory FIC de FIF Multimercado RL;40.796.008/0001-20;Multimercado;;32;Investidores qualificados;Multimercado;Alta Volatilidade;Long & Short
+Absolute Pace Long Biased Advisory FIC FIA;32.892.827/0001-43;Ações;;33;Investidores qualificados;Ações;Long Biased;0
+Reach Total Return FIC FIA;26.362.460/0001-53;Ações;;16;Investidores qualificados;Ações;Long Biased;0
+Genoa Capital Arpa Advisory FIF;39.317.019/0001-00;Multimercado;;32;Investidores qualificados;Ações;Long Biased;0
